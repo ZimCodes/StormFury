@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PipelineBuildEvent xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <SourceFile>C:/Users/Spidakid/Desktop/Right/School Projects/Fall2017/GP1/Monog/project/Final idea/DO NOT OPEN/IM WARNING YOU!/Possible Dice/StormFury/MonoGameLibrary/Content/Arial.spritefont</SourceFile>
+  <SourceTime>2017-10-01T15:31:50-05:00</SourceTime>
+  <DestFile>C:/Users/Spidakid/Desktop/Right/School Projects/Fall2017/GP1/Monog/project/Final idea/DO NOT OPEN/IM WARNING YOU!/Possible Dice/StormFury/MonoGameLibrary/Content/bin/DesktopGL/Arial.xnb</DestFile>
+  <DestTime>2018-01-21T10:35:05.5857532-06:00</DestTime>
+  <Importer>FontDescriptionImporter</Importer>
+  <ImporterTime>2017-03-01T09:05:36-06:00</ImporterTime>
+  <Processor>FontDescriptionProcessor</Processor>
+  <ProcessorTime>2017-03-01T09:05:36-06:00</ProcessorTime>
+  <Parameters>
+    <Key>TextureFormat</Key>
+    <Value>Compressed</Value>
+  </Parameters>
+  <Dependencies />
+  <BuildAsset />
+  <BuildOutput />
+</PipelineBuildEvent>

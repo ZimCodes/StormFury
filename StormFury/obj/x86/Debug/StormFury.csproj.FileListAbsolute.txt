@@ -1,0 +1,153 @@
+F:\GP1\Monog\project\Final idea\Possible Dice\StormFury\StormFury\bin\Windows\x86\Debug\Content\Arial.xnb
+F:\GP1\Monog\project\Final idea\Possible Dice\StormFury\StormFury\bin\Windows\x86\Debug\Content\SpriteMarker.xnb
+F:\GP1\Monog\project\Final idea\Possible Dice\StormFury\StormFury\bin\Windows\x86\Debug\Content\airplane.xnb
+F:\GP1\Monog\project\Final idea\Possible Dice\StormFury\StormFury\bin\Windows\x86\Debug\Content\Fish.xnb
+F:\GP1\Monog\project\Final idea\Possible Dice\StormFury\StormFury\bin\Windows\x86\Debug\Content\font.xnb
+F:\GP1\Monog\project\Final idea\Possible Dice\StormFury\StormFury\bin\Windows\x86\Debug\Content\game.xnb
+F:\GP1\Monog\project\Final idea\Possible Dice\StormFury\StormFury\bin\Windows\x86\Debug\Content\heart.xnb
+F:\GP1\Monog\project\Final idea\Possible Dice\StormFury\StormFury\bin\Windows\x86\Debug\Content\hurricane.xnb
+F:\GP1\Monog\project\Final idea\Possible Dice\StormFury\StormFury\bin\Windows\x86\Debug\Content\intro.xnb
+F:\GP1\Monog\project\Final idea\Possible Dice\StormFury\StormFury\bin\Windows\x86\Debug\Content\missile.xnb
+F:\GP1\Monog\project\Final idea\Possible Dice\StormFury\StormFury\bin\Windows\x86\Debug\Content\story.xnb
+F:\GP1\Monog\project\Final idea\Possible Dice\StormFury\StormFury\bin\Windows\x86\Debug\OpenTK.dll.config
+F:\GP1\Monog\project\Final idea\Possible Dice\StormFury\StormFury\bin\Windows\x86\Debug\StormFury.exe
+F:\GP1\Monog\project\Final idea\Possible Dice\StormFury\StormFury\bin\Windows\x86\Debug\StormFury.pdb
+F:\GP1\Monog\project\Final idea\Possible Dice\StormFury\StormFury\bin\Windows\x86\Debug\MonoGame.Framework.dll
+F:\GP1\Monog\project\Final idea\Possible Dice\StormFury\StormFury\bin\Windows\x86\Debug\MonoGameLibrary.dll
+F:\GP1\Monog\project\Final idea\Possible Dice\StormFury\StormFury\bin\Windows\x86\Debug\SharpDX.MediaFoundation.dll
+F:\GP1\Monog\project\Final idea\Possible Dice\StormFury\StormFury\bin\Windows\x86\Debug\SharpDX.dll
+F:\GP1\Monog\project\Final idea\Possible Dice\StormFury\StormFury\bin\Windows\x86\Debug\SharpDX.XAudio2.dll
+F:\GP1\Monog\project\Final idea\Possible Dice\StormFury\StormFury\bin\Windows\x86\Debug\SharpDX.DXGI.dll
+F:\GP1\Monog\project\Final idea\Possible Dice\StormFury\StormFury\bin\Windows\x86\Debug\SharpDX.Direct3D11.dll
+F:\GP1\Monog\project\Final idea\Possible Dice\StormFury\StormFury\bin\Windows\x86\Debug\SharpDX.Direct2D1.dll
+F:\GP1\Monog\project\Final idea\Possible Dice\StormFury\StormFury\bin\Windows\x86\Debug\SharpDX.XInput.dll
+F:\GP1\Monog\project\Final idea\Possible Dice\StormFury\StormFury\bin\Windows\x86\Debug\SharpDX.Direct3D9.dll
+F:\GP1\Monog\project\Final idea\Possible Dice\StormFury\StormFury\bin\Windows\x86\Debug\MonoGameLibrary.pdb
+F:\GP1\Monog\project\Final idea\Possible Dice\StormFury\StormFury\bin\Windows\x86\Debug\MonoGame.Framework.xml
+F:\GP1\Monog\project\Final idea\Possible Dice\StormFury\StormFury\bin\Windows\x86\Debug\SharpDX.MediaFoundation.xml
+F:\GP1\Monog\project\Final idea\Possible Dice\StormFury\StormFury\bin\Windows\x86\Debug\SharpDX.xml
+F:\GP1\Monog\project\Final idea\Possible Dice\StormFury\StormFury\bin\Windows\x86\Debug\SharpDX.XAudio2.xml
+F:\GP1\Monog\project\Final idea\Possible Dice\StormFury\StormFury\bin\Windows\x86\Debug\SharpDX.DXGI.xml
+F:\GP1\Monog\project\Final idea\Possible Dice\StormFury\StormFury\bin\Windows\x86\Debug\SharpDX.Direct3D11.xml
+F:\GP1\Monog\project\Final idea\Possible Dice\StormFury\StormFury\bin\Windows\x86\Debug\SharpDX.Direct2D1.xml
+F:\GP1\Monog\project\Final idea\Possible Dice\StormFury\StormFury\bin\Windows\x86\Debug\SharpDX.XInput.xml
+F:\GP1\Monog\project\Final idea\Possible Dice\StormFury\StormFury\bin\Windows\x86\Debug\SharpDX.Direct3D9.xml
+F:\GP1\Monog\project\Final idea\Possible Dice\StormFury\StormFury\obj\x86\Debug\StormFury.csprojResolveAssemblyReference.cache
+F:\GP1\Monog\project\Final idea\Possible Dice\StormFury\StormFury\obj\x86\Debug\StormFury.csproj.CoreCompileInputs.cache
+F:\GP1\Monog\project\Final idea\Possible Dice\StormFury\StormFury\obj\x86\Debug\StormFury.exe
+F:\GP1\Monog\project\Final idea\Possible Dice\StormFury\StormFury\obj\x86\Debug\StormFury.pdb
+F:\GP1\Monog\project\Final idea\DO NOT OPEN\IM WARNING YOU!\Possible Dice\StormFury\StormFury\bin\Windows\x86\Debug\Content\Arial.xnb
+F:\GP1\Monog\project\Final idea\DO NOT OPEN\IM WARNING YOU!\Possible Dice\StormFury\StormFury\bin\Windows\x86\Debug\Content\SpriteMarker.xnb
+F:\GP1\Monog\project\Final idea\DO NOT OPEN\IM WARNING YOU!\Possible Dice\StormFury\StormFury\bin\Windows\x86\Debug\Content\airplane.xnb
+F:\GP1\Monog\project\Final idea\DO NOT OPEN\IM WARNING YOU!\Possible Dice\StormFury\StormFury\bin\Windows\x86\Debug\Content\Fish.xnb
+F:\GP1\Monog\project\Final idea\DO NOT OPEN\IM WARNING YOU!\Possible Dice\StormFury\StormFury\bin\Windows\x86\Debug\Content\font.xnb
+F:\GP1\Monog\project\Final idea\DO NOT OPEN\IM WARNING YOU!\Possible Dice\StormFury\StormFury\bin\Windows\x86\Debug\Content\game.xnb
+F:\GP1\Monog\project\Final idea\DO NOT OPEN\IM WARNING YOU!\Possible Dice\StormFury\StormFury\bin\Windows\x86\Debug\Content\heart.xnb
+F:\GP1\Monog\project\Final idea\DO NOT OPEN\IM WARNING YOU!\Possible Dice\StormFury\StormFury\bin\Windows\x86\Debug\Content\hurricane.xnb
+F:\GP1\Monog\project\Final idea\DO NOT OPEN\IM WARNING YOU!\Possible Dice\StormFury\StormFury\bin\Windows\x86\Debug\Content\intro.xnb
+F:\GP1\Monog\project\Final idea\DO NOT OPEN\IM WARNING YOU!\Possible Dice\StormFury\StormFury\bin\Windows\x86\Debug\Content\missile.xnb
+F:\GP1\Monog\project\Final idea\DO NOT OPEN\IM WARNING YOU!\Possible Dice\StormFury\StormFury\bin\Windows\x86\Debug\Content\story.xnb
+F:\GP1\Monog\project\Final idea\DO NOT OPEN\IM WARNING YOU!\Possible Dice\StormFury\StormFury\bin\Windows\x86\Debug\OpenTK.dll.config
+F:\GP1\Monog\project\Final idea\DO NOT OPEN\IM WARNING YOU!\Possible Dice\StormFury\StormFury\bin\Windows\x86\Debug\StormFury.exe
+F:\GP1\Monog\project\Final idea\DO NOT OPEN\IM WARNING YOU!\Possible Dice\StormFury\StormFury\bin\Windows\x86\Debug\StormFury.pdb
+F:\GP1\Monog\project\Final idea\DO NOT OPEN\IM WARNING YOU!\Possible Dice\StormFury\StormFury\bin\Windows\x86\Debug\MonoGame.Framework.dll
+F:\GP1\Monog\project\Final idea\DO NOT OPEN\IM WARNING YOU!\Possible Dice\StormFury\StormFury\bin\Windows\x86\Debug\MonoGameLibrary.dll
+F:\GP1\Monog\project\Final idea\DO NOT OPEN\IM WARNING YOU!\Possible Dice\StormFury\StormFury\bin\Windows\x86\Debug\SharpDX.MediaFoundation.dll
+F:\GP1\Monog\project\Final idea\DO NOT OPEN\IM WARNING YOU!\Possible Dice\StormFury\StormFury\bin\Windows\x86\Debug\SharpDX.dll
+F:\GP1\Monog\project\Final idea\DO NOT OPEN\IM WARNING YOU!\Possible Dice\StormFury\StormFury\bin\Windows\x86\Debug\SharpDX.XAudio2.dll
+F:\GP1\Monog\project\Final idea\DO NOT OPEN\IM WARNING YOU!\Possible Dice\StormFury\StormFury\bin\Windows\x86\Debug\SharpDX.DXGI.dll
+F:\GP1\Monog\project\Final idea\DO NOT OPEN\IM WARNING YOU!\Possible Dice\StormFury\StormFury\bin\Windows\x86\Debug\SharpDX.Direct3D11.dll
+F:\GP1\Monog\project\Final idea\DO NOT OPEN\IM WARNING YOU!\Possible Dice\StormFury\StormFury\bin\Windows\x86\Debug\SharpDX.Direct2D1.dll
+F:\GP1\Monog\project\Final idea\DO NOT OPEN\IM WARNING YOU!\Possible Dice\StormFury\StormFury\bin\Windows\x86\Debug\SharpDX.XInput.dll
+F:\GP1\Monog\project\Final idea\DO NOT OPEN\IM WARNING YOU!\Possible Dice\StormFury\StormFury\bin\Windows\x86\Debug\SharpDX.Direct3D9.dll
+F:\GP1\Monog\project\Final idea\DO NOT OPEN\IM WARNING YOU!\Possible Dice\StormFury\StormFury\bin\Windows\x86\Debug\MonoGameLibrary.pdb
+F:\GP1\Monog\project\Final idea\DO NOT OPEN\IM WARNING YOU!\Possible Dice\StormFury\StormFury\bin\Windows\x86\Debug\MonoGame.Framework.xml
+F:\GP1\Monog\project\Final idea\DO NOT OPEN\IM WARNING YOU!\Possible Dice\StormFury\StormFury\bin\Windows\x86\Debug\SharpDX.MediaFoundation.xml
+F:\GP1\Monog\project\Final idea\DO NOT OPEN\IM WARNING YOU!\Possible Dice\StormFury\StormFury\bin\Windows\x86\Debug\SharpDX.xml
+F:\GP1\Monog\project\Final idea\DO NOT OPEN\IM WARNING YOU!\Possible Dice\StormFury\StormFury\bin\Windows\x86\Debug\SharpDX.XAudio2.xml
+F:\GP1\Monog\project\Final idea\DO NOT OPEN\IM WARNING YOU!\Possible Dice\StormFury\StormFury\bin\Windows\x86\Debug\SharpDX.DXGI.xml
+F:\GP1\Monog\project\Final idea\DO NOT OPEN\IM WARNING YOU!\Possible Dice\StormFury\StormFury\bin\Windows\x86\Debug\SharpDX.Direct3D11.xml
+F:\GP1\Monog\project\Final idea\DO NOT OPEN\IM WARNING YOU!\Possible Dice\StormFury\StormFury\bin\Windows\x86\Debug\SharpDX.Direct2D1.xml
+F:\GP1\Monog\project\Final idea\DO NOT OPEN\IM WARNING YOU!\Possible Dice\StormFury\StormFury\bin\Windows\x86\Debug\SharpDX.XInput.xml
+F:\GP1\Monog\project\Final idea\DO NOT OPEN\IM WARNING YOU!\Possible Dice\StormFury\StormFury\bin\Windows\x86\Debug\SharpDX.Direct3D9.xml
+F:\GP1\Monog\project\Final idea\DO NOT OPEN\IM WARNING YOU!\Possible Dice\StormFury\StormFury\obj\x86\Debug\StormFury.csprojResolveAssemblyReference.cache
+F:\GP1\Monog\project\Final idea\DO NOT OPEN\IM WARNING YOU!\Possible Dice\StormFury\StormFury\obj\x86\Debug\StormFury.csproj.CoreCompileInputs.cache
+F:\GP1\Monog\project\Final idea\DO NOT OPEN\IM WARNING YOU!\Possible Dice\StormFury\StormFury\obj\x86\Debug\StormFury.exe
+F:\GP1\Monog\project\Final idea\DO NOT OPEN\IM WARNING YOU!\Possible Dice\StormFury\StormFury\obj\x86\Debug\StormFury.pdb
+D:\GP1\Monog\project\Final idea\DO NOT OPEN\IM WARNING YOU!\Possible Dice\StormFury\StormFury\bin\Windows\x86\Debug\Content\Arial.xnb
+D:\GP1\Monog\project\Final idea\DO NOT OPEN\IM WARNING YOU!\Possible Dice\StormFury\StormFury\bin\Windows\x86\Debug\Content\SpriteMarker.xnb
+D:\GP1\Monog\project\Final idea\DO NOT OPEN\IM WARNING YOU!\Possible Dice\StormFury\StormFury\bin\Windows\x86\Debug\Content\airplane.xnb
+D:\GP1\Monog\project\Final idea\DO NOT OPEN\IM WARNING YOU!\Possible Dice\StormFury\StormFury\bin\Windows\x86\Debug\Content\Fish.xnb
+D:\GP1\Monog\project\Final idea\DO NOT OPEN\IM WARNING YOU!\Possible Dice\StormFury\StormFury\bin\Windows\x86\Debug\Content\font.xnb
+D:\GP1\Monog\project\Final idea\DO NOT OPEN\IM WARNING YOU!\Possible Dice\StormFury\StormFury\bin\Windows\x86\Debug\Content\game.xnb
+D:\GP1\Monog\project\Final idea\DO NOT OPEN\IM WARNING YOU!\Possible Dice\StormFury\StormFury\bin\Windows\x86\Debug\Content\heart.xnb
+D:\GP1\Monog\project\Final idea\DO NOT OPEN\IM WARNING YOU!\Possible Dice\StormFury\StormFury\bin\Windows\x86\Debug\Content\hurricane.xnb
+D:\GP1\Monog\project\Final idea\DO NOT OPEN\IM WARNING YOU!\Possible Dice\StormFury\StormFury\bin\Windows\x86\Debug\Content\intro.xnb
+D:\GP1\Monog\project\Final idea\DO NOT OPEN\IM WARNING YOU!\Possible Dice\StormFury\StormFury\bin\Windows\x86\Debug\Content\missile.xnb
+D:\GP1\Monog\project\Final idea\DO NOT OPEN\IM WARNING YOU!\Possible Dice\StormFury\StormFury\bin\Windows\x86\Debug\Content\story.xnb
+D:\GP1\Monog\project\Final idea\DO NOT OPEN\IM WARNING YOU!\Possible Dice\StormFury\StormFury\bin\Windows\x86\Debug\OpenTK.dll.config
+D:\GP1\Monog\project\Final idea\DO NOT OPEN\IM WARNING YOU!\Possible Dice\StormFury\StormFury\bin\Windows\x86\Debug\StormFury.exe
+D:\GP1\Monog\project\Final idea\DO NOT OPEN\IM WARNING YOU!\Possible Dice\StormFury\StormFury\bin\Windows\x86\Debug\StormFury.pdb
+D:\GP1\Monog\project\Final idea\DO NOT OPEN\IM WARNING YOU!\Possible Dice\StormFury\StormFury\bin\Windows\x86\Debug\MonoGame.Framework.dll
+D:\GP1\Monog\project\Final idea\DO NOT OPEN\IM WARNING YOU!\Possible Dice\StormFury\StormFury\bin\Windows\x86\Debug\MonoGameLibrary.dll
+D:\GP1\Monog\project\Final idea\DO NOT OPEN\IM WARNING YOU!\Possible Dice\StormFury\StormFury\bin\Windows\x86\Debug\SharpDX.MediaFoundation.dll
+D:\GP1\Monog\project\Final idea\DO NOT OPEN\IM WARNING YOU!\Possible Dice\StormFury\StormFury\bin\Windows\x86\Debug\SharpDX.dll
+D:\GP1\Monog\project\Final idea\DO NOT OPEN\IM WARNING YOU!\Possible Dice\StormFury\StormFury\bin\Windows\x86\Debug\SharpDX.XAudio2.dll
+D:\GP1\Monog\project\Final idea\DO NOT OPEN\IM WARNING YOU!\Possible Dice\StormFury\StormFury\bin\Windows\x86\Debug\SharpDX.DXGI.dll
+D:\GP1\Monog\project\Final idea\DO NOT OPEN\IM WARNING YOU!\Possible Dice\StormFury\StormFury\bin\Windows\x86\Debug\SharpDX.Direct3D11.dll
+D:\GP1\Monog\project\Final idea\DO NOT OPEN\IM WARNING YOU!\Possible Dice\StormFury\StormFury\bin\Windows\x86\Debug\SharpDX.Direct2D1.dll
+D:\GP1\Monog\project\Final idea\DO NOT OPEN\IM WARNING YOU!\Possible Dice\StormFury\StormFury\bin\Windows\x86\Debug\SharpDX.XInput.dll
+D:\GP1\Monog\project\Final idea\DO NOT OPEN\IM WARNING YOU!\Possible Dice\StormFury\StormFury\bin\Windows\x86\Debug\SharpDX.Direct3D9.dll
+D:\GP1\Monog\project\Final idea\DO NOT OPEN\IM WARNING YOU!\Possible Dice\StormFury\StormFury\bin\Windows\x86\Debug\MonoGameLibrary.pdb
+D:\GP1\Monog\project\Final idea\DO NOT OPEN\IM WARNING YOU!\Possible Dice\StormFury\StormFury\bin\Windows\x86\Debug\MonoGame.Framework.xml
+D:\GP1\Monog\project\Final idea\DO NOT OPEN\IM WARNING YOU!\Possible Dice\StormFury\StormFury\bin\Windows\x86\Debug\SharpDX.MediaFoundation.xml
+D:\GP1\Monog\project\Final idea\DO NOT OPEN\IM WARNING YOU!\Possible Dice\StormFury\StormFury\bin\Windows\x86\Debug\SharpDX.xml
+D:\GP1\Monog\project\Final idea\DO NOT OPEN\IM WARNING YOU!\Possible Dice\StormFury\StormFury\bin\Windows\x86\Debug\SharpDX.XAudio2.xml
+D:\GP1\Monog\project\Final idea\DO NOT OPEN\IM WARNING YOU!\Possible Dice\StormFury\StormFury\bin\Windows\x86\Debug\SharpDX.DXGI.xml
+D:\GP1\Monog\project\Final idea\DO NOT OPEN\IM WARNING YOU!\Possible Dice\StormFury\StormFury\bin\Windows\x86\Debug\SharpDX.Direct3D11.xml
+D:\GP1\Monog\project\Final idea\DO NOT OPEN\IM WARNING YOU!\Possible Dice\StormFury\StormFury\bin\Windows\x86\Debug\SharpDX.Direct2D1.xml
+D:\GP1\Monog\project\Final idea\DO NOT OPEN\IM WARNING YOU!\Possible Dice\StormFury\StormFury\bin\Windows\x86\Debug\SharpDX.XInput.xml
+D:\GP1\Monog\project\Final idea\DO NOT OPEN\IM WARNING YOU!\Possible Dice\StormFury\StormFury\bin\Windows\x86\Debug\SharpDX.Direct3D9.xml
+D:\GP1\Monog\project\Final idea\DO NOT OPEN\IM WARNING YOU!\Possible Dice\StormFury\StormFury\obj\x86\Debug\StormFury.csprojResolveAssemblyReference.cache
+D:\GP1\Monog\project\Final idea\DO NOT OPEN\IM WARNING YOU!\Possible Dice\StormFury\StormFury\obj\x86\Debug\StormFury.csproj.CoreCompileInputs.cache
+D:\GP1\Monog\project\Final idea\DO NOT OPEN\IM WARNING YOU!\Possible Dice\StormFury\StormFury\obj\x86\Debug\StormFury.exe
+D:\GP1\Monog\project\Final idea\DO NOT OPEN\IM WARNING YOU!\Possible Dice\StormFury\StormFury\obj\x86\Debug\StormFury.pdb
+C:\Users\Spidakid\Desktop\Right\School Projects\Fall2017\GP1\Monog\project\Final idea\DO NOT OPEN\IM WARNING YOU!\Possible Dice\StormFury\StormFury\bin\Windows\x86\Debug\Content\Arial.xnb
+C:\Users\Spidakid\Desktop\Right\School Projects\Fall2017\GP1\Monog\project\Final idea\DO NOT OPEN\IM WARNING YOU!\Possible Dice\StormFury\StormFury\bin\Windows\x86\Debug\Content\SpriteMarker.xnb
+C:\Users\Spidakid\Desktop\Right\School Projects\Fall2017\GP1\Monog\project\Final idea\DO NOT OPEN\IM WARNING YOU!\Possible Dice\StormFury\StormFury\bin\Windows\x86\Debug\Content\airplane.xnb
+C:\Users\Spidakid\Desktop\Right\School Projects\Fall2017\GP1\Monog\project\Final idea\DO NOT OPEN\IM WARNING YOU!\Possible Dice\StormFury\StormFury\bin\Windows\x86\Debug\Content\Fish.xnb
+C:\Users\Spidakid\Desktop\Right\School Projects\Fall2017\GP1\Monog\project\Final idea\DO NOT OPEN\IM WARNING YOU!\Possible Dice\StormFury\StormFury\bin\Windows\x86\Debug\Content\font.xnb
+C:\Users\Spidakid\Desktop\Right\School Projects\Fall2017\GP1\Monog\project\Final idea\DO NOT OPEN\IM WARNING YOU!\Possible Dice\StormFury\StormFury\bin\Windows\x86\Debug\Content\game.xnb
+C:\Users\Spidakid\Desktop\Right\School Projects\Fall2017\GP1\Monog\project\Final idea\DO NOT OPEN\IM WARNING YOU!\Possible Dice\StormFury\StormFury\bin\Windows\x86\Debug\Content\heart.xnb
+C:\Users\Spidakid\Desktop\Right\School Projects\Fall2017\GP1\Monog\project\Final idea\DO NOT OPEN\IM WARNING YOU!\Possible Dice\StormFury\StormFury\bin\Windows\x86\Debug\Content\hurricane.xnb
+C:\Users\Spidakid\Desktop\Right\School Projects\Fall2017\GP1\Monog\project\Final idea\DO NOT OPEN\IM WARNING YOU!\Possible Dice\StormFury\StormFury\bin\Windows\x86\Debug\Content\intro.xnb
+C:\Users\Spidakid\Desktop\Right\School Projects\Fall2017\GP1\Monog\project\Final idea\DO NOT OPEN\IM WARNING YOU!\Possible Dice\StormFury\StormFury\bin\Windows\x86\Debug\Content\missile.xnb
+C:\Users\Spidakid\Desktop\Right\School Projects\Fall2017\GP1\Monog\project\Final idea\DO NOT OPEN\IM WARNING YOU!\Possible Dice\StormFury\StormFury\bin\Windows\x86\Debug\Content\story.xnb
+C:\Users\Spidakid\Desktop\Right\School Projects\Fall2017\GP1\Monog\project\Final idea\DO NOT OPEN\IM WARNING YOU!\Possible Dice\StormFury\StormFury\bin\Windows\x86\Debug\OpenTK.dll.config
+C:\Users\Spidakid\Desktop\Right\School Projects\Fall2017\GP1\Monog\project\Final idea\DO NOT OPEN\IM WARNING YOU!\Possible Dice\StormFury\StormFury\bin\Windows\x86\Debug\StormFury.exe
+C:\Users\Spidakid\Desktop\Right\School Projects\Fall2017\GP1\Monog\project\Final idea\DO NOT OPEN\IM WARNING YOU!\Possible Dice\StormFury\StormFury\bin\Windows\x86\Debug\StormFury.pdb
+C:\Users\Spidakid\Desktop\Right\School Projects\Fall2017\GP1\Monog\project\Final idea\DO NOT OPEN\IM WARNING YOU!\Possible Dice\StormFury\StormFury\bin\Windows\x86\Debug\MonoGame.Framework.dll
+C:\Users\Spidakid\Desktop\Right\School Projects\Fall2017\GP1\Monog\project\Final idea\DO NOT OPEN\IM WARNING YOU!\Possible Dice\StormFury\StormFury\bin\Windows\x86\Debug\MonoGameLibrary.dll
+C:\Users\Spidakid\Desktop\Right\School Projects\Fall2017\GP1\Monog\project\Final idea\DO NOT OPEN\IM WARNING YOU!\Possible Dice\StormFury\StormFury\bin\Windows\x86\Debug\SharpDX.MediaFoundation.dll
+C:\Users\Spidakid\Desktop\Right\School Projects\Fall2017\GP1\Monog\project\Final idea\DO NOT OPEN\IM WARNING YOU!\Possible Dice\StormFury\StormFury\bin\Windows\x86\Debug\SharpDX.dll
+C:\Users\Spidakid\Desktop\Right\School Projects\Fall2017\GP1\Monog\project\Final idea\DO NOT OPEN\IM WARNING YOU!\Possible Dice\StormFury\StormFury\bin\Windows\x86\Debug\SharpDX.XAudio2.dll
+C:\Users\Spidakid\Desktop\Right\School Projects\Fall2017\GP1\Monog\project\Final idea\DO NOT OPEN\IM WARNING YOU!\Possible Dice\StormFury\StormFury\bin\Windows\x86\Debug\SharpDX.DXGI.dll
+C:\Users\Spidakid\Desktop\Right\School Projects\Fall2017\GP1\Monog\project\Final idea\DO NOT OPEN\IM WARNING YOU!\Possible Dice\StormFury\StormFury\bin\Windows\x86\Debug\SharpDX.Direct3D11.dll
+C:\Users\Spidakid\Desktop\Right\School Projects\Fall2017\GP1\Monog\project\Final idea\DO NOT OPEN\IM WARNING YOU!\Possible Dice\StormFury\StormFury\bin\Windows\x86\Debug\SharpDX.Direct2D1.dll
+C:\Users\Spidakid\Desktop\Right\School Projects\Fall2017\GP1\Monog\project\Final idea\DO NOT OPEN\IM WARNING YOU!\Possible Dice\StormFury\StormFury\bin\Windows\x86\Debug\SharpDX.XInput.dll
+C:\Users\Spidakid\Desktop\Right\School Projects\Fall2017\GP1\Monog\project\Final idea\DO NOT OPEN\IM WARNING YOU!\Possible Dice\StormFury\StormFury\bin\Windows\x86\Debug\SharpDX.Direct3D9.dll
+C:\Users\Spidakid\Desktop\Right\School Projects\Fall2017\GP1\Monog\project\Final idea\DO NOT OPEN\IM WARNING YOU!\Possible Dice\StormFury\StormFury\bin\Windows\x86\Debug\MonoGameLibrary.pdb
+C:\Users\Spidakid\Desktop\Right\School Projects\Fall2017\GP1\Monog\project\Final idea\DO NOT OPEN\IM WARNING YOU!\Possible Dice\StormFury\StormFury\bin\Windows\x86\Debug\MonoGame.Framework.xml
+C:\Users\Spidakid\Desktop\Right\School Projects\Fall2017\GP1\Monog\project\Final idea\DO NOT OPEN\IM WARNING YOU!\Possible Dice\StormFury\StormFury\bin\Windows\x86\Debug\SharpDX.MediaFoundation.xml
+C:\Users\Spidakid\Desktop\Right\School Projects\Fall2017\GP1\Monog\project\Final idea\DO NOT OPEN\IM WARNING YOU!\Possible Dice\StormFury\StormFury\bin\Windows\x86\Debug\SharpDX.xml
+C:\Users\Spidakid\Desktop\Right\School Projects\Fall2017\GP1\Monog\project\Final idea\DO NOT OPEN\IM WARNING YOU!\Possible Dice\StormFury\StormFury\bin\Windows\x86\Debug\SharpDX.XAudio2.xml
+C:\Users\Spidakid\Desktop\Right\School Projects\Fall2017\GP1\Monog\project\Final idea\DO NOT OPEN\IM WARNING YOU!\Possible Dice\StormFury\StormFury\bin\Windows\x86\Debug\SharpDX.DXGI.xml
+C:\Users\Spidakid\Desktop\Right\School Projects\Fall2017\GP1\Monog\project\Final idea\DO NOT OPEN\IM WARNING YOU!\Possible Dice\StormFury\StormFury\bin\Windows\x86\Debug\SharpDX.Direct3D11.xml
+C:\Users\Spidakid\Desktop\Right\School Projects\Fall2017\GP1\Monog\project\Final idea\DO NOT OPEN\IM WARNING YOU!\Possible Dice\StormFury\StormFury\bin\Windows\x86\Debug\SharpDX.Direct2D1.xml
+C:\Users\Spidakid\Desktop\Right\School Projects\Fall2017\GP1\Monog\project\Final idea\DO NOT OPEN\IM WARNING YOU!\Possible Dice\StormFury\StormFury\bin\Windows\x86\Debug\SharpDX.XInput.xml
+C:\Users\Spidakid\Desktop\Right\School Projects\Fall2017\GP1\Monog\project\Final idea\DO NOT OPEN\IM WARNING YOU!\Possible Dice\StormFury\StormFury\bin\Windows\x86\Debug\SharpDX.Direct3D9.xml
+C:\Users\Spidakid\Desktop\Right\School Projects\Fall2017\GP1\Monog\project\Final idea\DO NOT OPEN\IM WARNING YOU!\Possible Dice\StormFury\StormFury\obj\x86\Debug\StormFury.csproj.CoreCompileInputs.cache
+C:\Users\Spidakid\Desktop\Right\School Projects\Fall2017\GP1\Monog\project\Final idea\DO NOT OPEN\IM WARNING YOU!\Possible Dice\StormFury\StormFury\obj\x86\Debug\StormFury.exe
+C:\Users\Spidakid\Desktop\Right\School Projects\Fall2017\GP1\Monog\project\Final idea\DO NOT OPEN\IM WARNING YOU!\Possible Dice\StormFury\StormFury\obj\x86\Debug\StormFury.pdb
+C:\Users\Spidakid\Desktop\Right\School Projects\Fall2017\GP1\Monog\project\Final idea\DO NOT OPEN\IM WARNING YOU!\Possible Dice\StormFury\StormFury\obj\x86\Debug\StormFury.csprojAssemblyReference.cache
+C:\Users\Spidakid\Desktop\Right\School Projects\Fall2017\GP1\Monog\project\Final idea\DO NOT OPEN\IM WARNING YOU!\Possible Dice\StormFury\StormFury\obj\x86\Debug\StormFury.csproj.CopyComplete

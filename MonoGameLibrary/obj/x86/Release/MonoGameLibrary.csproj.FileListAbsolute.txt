@@ -1,0 +1,12 @@
+C:\Users\Spidakid\Desktop\Right\School Projects\Fall2017\GP1\Monog\project\Final idea\DO NOT OPEN\IM WARNING YOU!\Possible Dice\StormFury\MonoGameLibrary\bin\DesktopGL\x86\Release\Content\Arial.xnb
+C:\Users\Spidakid\Desktop\Right\School Projects\Fall2017\GP1\Monog\project\Final idea\DO NOT OPEN\IM WARNING YOU!\Possible Dice\StormFury\MonoGameLibrary\bin\DesktopGL\x86\Release\Content\SpriteMarker.xnb
+C:\Users\Spidakid\Desktop\Right\School Projects\Fall2017\GP1\Monog\project\Final idea\DO NOT OPEN\IM WARNING YOU!\Possible Dice\StormFury\MonoGameLibrary\bin\DesktopGL\x86\Release\OpenTK.dll.config
+C:\Users\Spidakid\Desktop\Right\School Projects\Fall2017\GP1\Monog\project\Final idea\DO NOT OPEN\IM WARNING YOU!\Possible Dice\StormFury\MonoGameLibrary\bin\DesktopGL\x86\Release\MonoGameLibrary.dll
+C:\Users\Spidakid\Desktop\Right\School Projects\Fall2017\GP1\Monog\project\Final idea\DO NOT OPEN\IM WARNING YOU!\Possible Dice\StormFury\MonoGameLibrary\bin\DesktopGL\x86\Release\MonoGameLibrary.pdb
+C:\Users\Spidakid\Desktop\Right\School Projects\Fall2017\GP1\Monog\project\Final idea\DO NOT OPEN\IM WARNING YOU!\Possible Dice\StormFury\MonoGameLibrary\bin\DesktopGL\x86\Release\MonoGame.Framework.dll
+C:\Users\Spidakid\Desktop\Right\School Projects\Fall2017\GP1\Monog\project\Final idea\DO NOT OPEN\IM WARNING YOU!\Possible Dice\StormFury\MonoGameLibrary\bin\DesktopGL\x86\Release\MonoGame.Framework.dll.config
+C:\Users\Spidakid\Desktop\Right\School Projects\Fall2017\GP1\Monog\project\Final idea\DO NOT OPEN\IM WARNING YOU!\Possible Dice\StormFury\MonoGameLibrary\obj\x86\Release\MonoGameLibrary.csproj.CoreCompileInputs.cache
+C:\Users\Spidakid\Desktop\Right\School Projects\Fall2017\GP1\Monog\project\Final idea\DO NOT OPEN\IM WARNING YOU!\Possible Dice\StormFury\MonoGameLibrary\obj\x86\Release\MonoGameLibrary.dll
+C:\Users\Spidakid\Desktop\Right\School Projects\Fall2017\GP1\Monog\project\Final idea\DO NOT OPEN\IM WARNING YOU!\Possible Dice\StormFury\MonoGameLibrary\obj\x86\Release\MonoGameLibrary.pdb
+C:\Users\Spidakid\Desktop\Right\School Projects\Fall2017\GP1\Monog\project\Final idea\DO NOT OPEN\IM WARNING YOU!\Possible Dice\StormFury\MonoGameLibrary\obj\x86\Release\MonoGameLibrary.csprojAssemblyReference.cache
+C:\Users\Spidakid\Desktop\Right\School Projects\Fall2017\GP1\Monog\project\Final idea\DO NOT OPEN\IM WARNING YOU!\Possible Dice\StormFury\MonoGameLibrary\obj\x86\Release\MonoGameLibrary.csproj.CopyComplete

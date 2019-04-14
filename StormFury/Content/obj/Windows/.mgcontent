@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<SourceFileCollection xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <Profile>Reach</Profile>
+  <Platform>Windows</Platform>
+  <Config />
+  <SourceFiles>
+    <File>C:/Users/Spidakid/Desktop/Right/School Projects/Fall2017/GP1/Monog/project/Final idea/DO NOT OPEN/IM WARNING YOU!/Possible Dice/StormFury/StormFury/Content/game.png</File>
+    <File>C:/Users/Spidakid/Desktop/Right/School Projects/Fall2017/GP1/Monog/project/Final idea/DO NOT OPEN/IM WARNING YOU!/Possible Dice/StormFury/StormFury/Content/intro.png</File>
+    <File>C:/Users/Spidakid/Desktop/Right/School Projects/Fall2017/GP1/Monog/project/Final idea/DO NOT OPEN/IM WARNING YOU!/Possible Dice/StormFury/StormFury/Content/story.png</File>
+    <File>C:/Users/Spidakid/Desktop/Right/School Projects/Fall2017/GP1/Monog/project/Final idea/DO NOT OPEN/IM WARNING YOU!/Possible Dice/StormFury/StormFury/Content/font.spritefont</File>
+    <File>C:/Users/Spidakid/Desktop/Right/School Projects/Fall2017/GP1/Monog/project/Final idea/DO NOT OPEN/IM WARNING YOU!/Possible Dice/StormFury/StormFury/Content/airplane.png</File>
+    <File>C:/Users/Spidakid/Desktop/Right/School Projects/Fall2017/GP1/Monog/project/Final idea/DO NOT OPEN/IM WARNING YOU!/Possible Dice/StormFury/StormFury/Content/missile.png</File>
+    <File>C:/Users/Spidakid/Desktop/Right/School Projects/Fall2017/GP1/Monog/project/Final idea/DO NOT OPEN/IM WARNING YOU!/Possible Dice/StormFury/StormFury/Content/Fish.png</File>
+    <File>C:/Users/Spidakid/Desktop/Right/School Projects/Fall2017/GP1/Monog/project/Final idea/DO NOT OPEN/IM WARNING YOU!/Possible Dice/StormFury/StormFury/Content/heart.png</File>
+    <File>C:/Users/Spidakid/Desktop/Right/School Projects/Fall2017/GP1/Monog/project/Final idea/DO NOT OPEN/IM WARNING YOU!/Possible Dice/StormFury/StormFury/Content/hurricane.png</File>
+  </SourceFiles>
+</SourceFileCollection>
